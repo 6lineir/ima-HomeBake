@@ -95,10 +95,16 @@ export default {
             height: '0',
           },
         },
+        'text-reveal-foreground': {
+          '0%': { 'background-size': '200% 200%', 'background-position': '200% center', color: 'transparent' },
+          '35%': { 'background-size': '200% 200%', 'background-position': '200% center', color: 'transparent' },
+          '100%': { 'background-size': '200% 200%', 'background-position': '100% center', color: 'transparent' },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
+        'text-reveal-foreground': 'text-reveal-foreground 1.5s ease-out forwards',
       },
     },
   },

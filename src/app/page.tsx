@@ -8,9 +8,9 @@ import ScrollReveal from '@/components/scroll-reveal';
 import { PlaceHolderImages, type ImagePlaceholder } from '@/lib/placeholder-images';
 import type { Cake } from '@/types';
 import { Instagram, Phone, Mail, ArrowRight } from 'lucide-react';
+import { HeroVideo } from '@/components/hero-video';
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-cake');
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-image');
 
   // We'll use the existing cake images as our instagram posts for now.
@@ -32,30 +32,23 @@ export default function Home() {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative h-[90vh] min-h-[600px] w-full flex items-center justify-center text-center text-white">
-          <div className="absolute inset-0 bg-black/40 z-10" />
-          {heroImage && (
-            <Image
-              src={heroImage.imageUrl}
-              alt="Artisan cake"
-              fill
-              className="object-cover"
-              priority
-              data-ai-hint={heroImage.imageHint}
-            />
-          )}
+        <section className="relative h-[90vh] min-h-[600px] w-full flex items-center justify-center text-center text-white overflow-hidden">
+          <HeroVideo />
+          <div className="absolute inset-0 bg-black/50 z-10" />
           <div className="relative z-20 flex flex-col items-center px-4">
             <ScrollReveal>
-              <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl drop-shadow-lg">
-                Baking Dreams into Reality
-              </h1>
+              <div className="animate-text-reveal-foreground [text-wrap:balance]" style={{animationDelay: '0.5s'}}>
+                <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl drop-shadow-lg bg-clip-text text-transparent bg-gradient-to-br from-white via-neutral-200 to-white">
+                  Baking Dreams into Reality
+                </h1>
+              </div>
             </ScrollReveal>
-            <ScrollReveal delay={200}>
+            <ScrollReveal delay={500}>
               <p className="mt-4 max-w-2xl text-lg md:text-xl font-body drop-shadow-md">
                 Welcome to Ima HomeBake, where every cake is a piece of art, baked with love and the finest ingredients.
               </p>
             </ScrollReveal>
-            <ScrollReveal delay={400}>
+            <ScrollReveal delay={700}>
               <Button asChild size="lg" className="mt-8">
                 <Link href="#gallery">
                   View Our Creations <ArrowRight className="ml-2 h-5 w-5" />
