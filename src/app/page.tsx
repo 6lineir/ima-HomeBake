@@ -55,7 +55,7 @@ export default function Home() {
       <main className="flex-1">
         {/* Hero Section */}
         <section
-          className="relative h-[90vh] min-h-[600px] w-full flex items-center justify-center text-center text-white overflow-hidden parallax-bg"
+          className="relative h-[90vh] min-h-[600px] w-full flex items-center justify-center text-center text-white overflow-hidden parallax-bg pt-20"
           style={{ backgroundImage: heroImage ? `url(${heroImage.imageUrl})` : '' }}
         >
           <div className="absolute inset-0 bg-black/50 z-10" />

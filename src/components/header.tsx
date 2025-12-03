@@ -25,6 +25,7 @@ export function Header() {
       setScrolled(window.scrollY > 10);
     };
     window.addEventListener('scroll', handleScroll);
+    handleScroll(); // Set initial state
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -44,14 +45,14 @@ export function Header() {
   return (
     <header
       className={cn(
-        'sticky top-0 z-50 w-full transition-all duration-300',
-        scrolled ? 'bg-background/80 backdrop-blur-sm shadow-md' : 'bg-transparent'
+        'fixed top-0 z-50 w-full transition-all duration-300',
+        scrolled ? 'bg-background/95 backdrop-blur-sm shadow-lg' : 'bg-black/20 backdrop-blur-sm'
       )}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
         <Link href="/" className="flex items-center gap-3" onClick={closeMenu}>
           <Logo />
-          <span className={cn('font-headline text-2xl font-bold', scrolled ? 'text-foreground' : 'text-white md:text-foreground')}>
+          <span className={cn('font-headline text-2xl font-bold', scrolled ? 'text-foreground' : 'text-white')}>
             Ima HomeBake
           </span>
         </Link>
@@ -62,14 +63,19 @@ export function Header() {
             <Link 
               key={link.href} 
               href={link.href} 
-              className={cn('text-lg transition-colors hover:text-primary', scrolled ? 'text-foreground/80 hover:text-primary' : 'text-white hover:text-white/80', language === 'fa' ? 'font-vazir' : 'font-medium' )}
+              className={cn(
+                'text-lg transition-colors hover:text-primary', 
+                scrolled ? 'text-foreground/80 hover:text-primary' : 'text-white/90 hover:text-white', 
+                language === 'fa' ? 'font-vazir' : 'font-medium' 
+              )}
+              style={{ textShadow: scrolled ? 'none' : '0 1px 3px rgba(0,0,0,0.2)' }}
             >
               {link.label}
             </Link>
           ))}
            <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <Button variant="ghost" size="icon" className={cn(scrolled ? 'text-foreground' : 'text-white', 'hover:bg-white/10')}>
+              <Button variant="ghost" size="icon" className={cn(scrolled ? 'text-foreground/80' : 'text-white/90', 'hover:bg-white/10 hover:text-white')}>
                 <Globe className="h-6 w-6" />
                 <span className="sr-only">Change language</span>
               </Button>
