@@ -22,13 +22,14 @@ export default function Home() {
     // Generate posts on the client-side to avoid hydration mismatch
     const generatedPosts = PlaceHolderImages.filter(
       (img) => img.id.startsWith('cake-')
-    ).map((img) => ({
+    ).map((img, index) => ({
       id: img.id,
       imageUrl: img.imageUrl,
       imageHint: img.imageHint,
       caption: `Another beautiful creation! #${img.imageHint.replace(' ', '')} #ImaHomeBake`,
       likes: Math.floor(Math.random() * 200) + 50,
       comments: Math.floor(Math.random() * 30) + 5,
+      isReel: index % 3 === 0, // Mark every 3rd post as a reel for variety
     }));
     setInstagramPosts(generatedPosts);
   }, []);
@@ -83,7 +84,7 @@ export default function Home() {
                 </a>
               </Button>
             </ScrollReveal>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
               {instagramPosts.map((post, index) => (
                 <ScrollReveal key={post.id} delay={index * 100}>
                   <InstagramPost post={post} />

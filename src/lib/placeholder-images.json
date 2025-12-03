@@ -49,6 +49,24 @@
       "imageHint": "minimalist cake"
     },
     {
+      "id": "cake-7",
+      "description": "A vibrant rainbow-layered cake.",
+      "imageUrl": "https://images.unsplash.com/photo-1627309325513-39b057f897d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyYWluYm93JTIwY2FrZXxlbnwwfHx8fDE3NjQ4OTI4NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rainbow cake"
+    },
+    {
+      "id": "cake-8",
+      "description": "A rustic-style naked cake with berries.",
+      "imageUrl": "https://images.unsplash.com/photo-1599895821010-388a14352b27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxydXN0aWMlMjBjYWtlfGVufDB8fHx8MTc2NDg5Mjg1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rustic cake"
+    },
+    {
+      "id": "cake-9",
+      "description": "A luxurious red velvet cake slice.",
+      "imageUrl": "https://images.unsplash.com/photo-1616032179888-de882b53ebc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZWQlMjB2ZWx2ZXQlMjBjYWtlfGVufDB8fHx8MTc2NDg5Mjg1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red velvet"
+    },
+    {
       "id": "about-image",
       "description": "A portrait of the baker, Ima.",
       "imageUrl": "https://images.unsplash.com/photo-1741217737063-2f036463c63d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYWtlciUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDc2NDg2N3ww&ixlib=rb-4.1.0&q=80&w=1080",

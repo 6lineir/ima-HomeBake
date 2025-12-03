@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Heart, MessageCircle } from 'lucide-react';
+import { Heart, MessageCircle, Play } from 'lucide-react';
 
 interface InstagramPostProps {
   post: {
@@ -9,15 +9,16 @@ interface InstagramPostProps {
     caption: string;
     likes: number;
     comments: number;
+    isReel?: boolean;
   };
 }
 
 export function InstagramPost({ post }: InstagramPostProps) {
   return (
-    <a 
-      href="https://www.instagram.com/ima.homebake" 
-      target="_blank" 
-      rel="noopener noreferrer" 
+    <a
+      href="https://www.instagram.com/ima.homebake"
+      target="_blank"
+      rel="noopener noreferrer"
       className="group block relative overflow-hidden rounded-lg shadow-lg"
     >
       <Image
@@ -28,6 +29,11 @@ export function InstagramPost({ post }: InstagramPostProps) {
         className="aspect-square object-cover w-full transition-transform duration-300 group-hover:scale-105"
         data-ai-hint={post.imageHint}
       />
+      {post.isReel && (
+        <div className="absolute top-3 right-3 bg-black/50 p-2 rounded-full">
+          <Play className="w-5 h-5 text-white" fill="white" />
+        </div>
+      )}
       <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center p-4">
         <div className="flex items-center gap-6 text-white">
           <div className="flex items-center gap-2">
