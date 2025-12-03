@@ -79,8 +79,7 @@ const Carousel = React.forwardRef<
       setCanScrollNext(api.canScrollNext())
 
       // Add/remove is-snapped class
-       api.scrollSnapList().forEach((_, index) => {
-        const slide = api.slideNodes()[index]
+       api.slideNodes().forEach((slide, index) => {
         if (index === api.selectedScrollSnap()) {
           slide.classList.add('is-snapped')
         } else {
@@ -173,12 +172,12 @@ const CarouselContent = React.forwardRef<
   const { carouselRef, orientation } = useCarousel()
 
   return (
-    <div ref={carouselRef} className="overflow-hidden embla">
+    <div ref={carouselRef} className="overflow-hidden h-full">
       <div
         ref={ref}
         className={cn(
-          "flex embla__container",
-          orientation === "horizontal" ? "-ml-4" : "-mt-4 flex-col",
+          "flex h-full",
+          orientation === "horizontal" ? " -ml-0" : "-mt-4 flex-col",
           className
         )}
         {...props}
@@ -200,8 +199,8 @@ const CarouselItem = React.forwardRef<
       role="group"
       aria-roledescription="slide"
       className={cn(
-        "min-w-0 shrink-0 grow-0 basis-full embla__slide",
-        orientation === "horizontal" ? "pl-4" : "pt-4",
+        "min-w-0 shrink-0 grow-0 basis-full relative",
+        orientation === "horizontal" ? "pl-0" : "pt-4",
         className
       )}
       {...props}

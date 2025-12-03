@@ -1,5 +1,5 @@
 'use client';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -30,7 +30,7 @@ type InstagramPostType = ImagePlaceholder & {
 export default function Home() {
   const { t, language } = useLanguage();
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-image');
-  const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-cake');
+  const heroImages = PlaceHolderImages.filter(img => ['hero-cake', 'cake-1', 'cake-2', 'cake-3'].includes(img.id));
   const [instagramPosts, setInstagramPosts] = useState<InstagramPostType[]>([]);
 
   useEffect(() => {
@@ -47,6 +47,9 @@ export default function Home() {
     setInstagramPosts(generatedPosts);
   }, []);
 
+  const autoplayPlugin = useRef(
+    Autoplay({ delay: 5000, stopOnInteraction: true })
+  );
 
   return (
     <div dir={language === 'fa' ? 'rtl' : 'ltr'} className={`flex flex-col min-h-screen bg-background`}>
@@ -54,10 +57,30 @@ export default function Home() {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section
-          className="relative h-[90vh] min-h-[600px] w-full flex items-center justify-center text-center text-white overflow-hidden parallax-bg pt-20"
-          style={{ backgroundImage: heroImage ? `url(${heroImage.imageUrl})` : '' }}
-        >
+        <section className="relative h-[90vh] min-h-[600px] w-full flex items-center justify-center text-center text-white overflow-hidden pt-20">
+            <Carousel
+              className="absolute inset-0 w-full h-full"
+              plugins={[autoplayPlugin.current]}
+              onMouseEnter={autoplayPlugin.current.stop}
+              onMouseLeave={autoplayPlugin.current.reset}
+              opts={{ loop: true }}
+            >
+              <CarouselContent className="h-full">
+                {heroImages.map((image) => (
+                  <CarouselItem key={image.id} className="h-full">
+                    <Image
+                      src={image.imageUrl}
+                      alt={image.description}
+                      fill
+                      className="object-cover"
+                      priority={heroImages.indexOf(image) === 0}
+                      sizes="100vw"
+                      data-ai-hint={image.imageHint}
+                    />
+                  </CarouselItem>
+                ))}
+              </CarouselContent>
+            </Carousel>
           <div className="absolute inset-0 bg-black/50 z-10" />
           <div className="relative z-20 flex flex-col items-center px-4">
             <ScrollReveal>
