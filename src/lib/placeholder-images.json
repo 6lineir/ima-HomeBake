@@ -53,6 +53,24 @@
       "description": "A portrait of the baker, Ima.",
       "imageUrl": "https://images.unsplash.com/photo-1741217737063-2f036463c63d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYWtlciUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDc2NDg2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "baker portrait"
+    },
+    {
+      "id": "process-1",
+      "description": "High-quality baking ingredients like flour, eggs, and sugar.",
+      "imageUrl": "https://images.unsplash.com/photo-1629910403380-a6a71673e44c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiYWtpbmclMjBpbmdyZWRpZW50c3xlbnwwfHx8fDE3NjQ4NjI2NjF8MA&ixlib=rb-4.1.0&q=80&w=600",
+      "imageHint": "baking ingredients"
+    },
+    {
+      "id": "process-2",
+      "description": "A baker's hands skillfully kneading dough on a floured surface.",
+      "imageUrl": "https://images.unsplash.com/photo-1579781329621-6c2b0c39c43b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWtlciUyMGtsZWFkaW5nfGVufDB8fHx8MTc2NDg2MjY3NHww&ixlib=rb-4.1.0&q=80&w=600",
+      "imageHint": "baker kneading"
+    },
+    {
+      "id": "process-3",
+      "description": "A beautifully decorated cake being finalized with intricate details.",
+      "imageUrl": "https://images.unsplash.com/photo-1621689233958-c2a524773820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYWtlJTIwZGVjb3JhdGluZ3xlbnwwfHx8fDE3NjQ4NjI2ODJ8MA&ixlib=rb-4.1.0&q=80&w=600",
+      "imageHint": "cake decorating"
     }
   ]
 }

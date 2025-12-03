@@ -9,6 +9,7 @@ import { Menu } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 const navLinks = [
+  { href: '#process', label: 'Our Process' },
   { href: '#gallery', label: 'Gallery' },
   { href: '#about', label: 'About' },
   { href: '#contact', label: 'Contact' },

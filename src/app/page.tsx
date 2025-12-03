@@ -5,10 +5,10 @@ import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { InstagramPost } from '@/components/instagram-post';
 import ScrollReveal from '@/components/scroll-reveal';
-import { PlaceHolderImages, type ImagePlaceholder } from '@/lib/placeholder-images';
-import type { Cake } from '@/types';
-import { Instagram, Phone, Mail, ArrowRight } from 'lucide-react';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { Instagram, Phone, Mail, ArrowRight, ChefHat, Spatula, CakeSlice } from 'lucide-react';
 import { HeroVideo } from '@/components/hero-video';
+import { ProcessSection } from '@/components/process-section';
 
 export default function Home() {
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-image');
@@ -16,7 +16,7 @@ export default function Home() {
   // We'll use the existing cake images as our instagram posts for now.
   const instagramPosts = PlaceHolderImages.filter(
     (img) => img.id.startsWith('cake-')
-  ).map((img, index) => ({
+  ).map((img) => ({
     id: img.id,
     imageUrl: img.imageUrl,
     imageHint: img.imageHint,
@@ -58,8 +58,11 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Process Section */}
+        <ProcessSection />
+
         {/* Instagram Gallery Section */}
-        <section id="gallery" className="py-16 sm:py-24">
+        <section id="gallery" className="py-16 sm:py-24 bg-secondary">
           <div className="container mx-auto px-4">
             <ScrollReveal className="text-center mb-12">
               <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">Follow Our Journey on Instagram</h2>
@@ -83,7 +86,7 @@ export default function Home() {
         </section>
 
         {/* About Section */}
-        <section id="about" className="py-16 sm:py-24 bg-secondary">
+        <section id="about" className="py-16 sm:py-24 bg-background">
           <div className="container mx-auto px-4">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <ScrollReveal>
@@ -114,7 +117,7 @@ export default function Home() {
         </section>
 
         {/* Contact Section */}
-        <section id="contact" className="py-16 sm:py-24">
+        <section id="contact" className="py-16 sm:py-24 bg-secondary">
           <div className="container mx-auto px-4 text-center">
             <ScrollReveal>
               <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">Get in Touch</h2>
