@@ -12,6 +12,14 @@ import { Instagram, Phone, Mail, ArrowRight } from 'lucide-react';
 import { HeroVideo } from '@/components/hero-video';
 import { ProcessSection } from '@/components/process-section';
 import { useLanguage } from '@/context/language-context';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel"
+import Autoplay from "embla-carousel-autoplay"
 
 type InstagramPostType = ImagePlaceholder & {
   caption: string;
@@ -89,13 +97,29 @@ export default function Home() {
                 </a>
               </Button>
             </ScrollReveal>
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-              {instagramPosts.map((post, index) => (
-                <ScrollReveal key={post.id} delay={index * 100}>
-                  <InstagramPost post={post} />
-                </ScrollReveal>
-              ))}
-            </div>
+            <Carousel
+              opts={{
+                align: "center",
+                loop: true,
+              }}
+              plugins={[
+                Autoplay({
+                  delay: 3000,
+                  stopOnInteraction: true,
+                }),
+              ]}
+              className="w-full"
+            >
+              <CarouselContent className="-ml-4">
+                {instagramPosts.map((post, index) => (
+                  <CarouselItem key={post.id} className="md:basis-1/2 lg:basis-1/3 pl-4">
+                     <InstagramPost post={post} />
+                  </CarouselItem>
+                ))}
+              </CarouselContent>
+              <CarouselPrevious />
+              <CarouselNext />
+            </Carousel>
           </div>
         </section>
 
