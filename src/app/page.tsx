@@ -37,7 +37,7 @@ export default function Home() {
     // Generate posts on the client-side to avoid hydration mismatch
     const generatedPosts = PlaceHolderImages.filter(
       (img) => img.id.startsWith('cake-')
-    ).map((img, index) => ({
+    ).slice(0, 6).map((img, index) => ({
       ...img,
       caption: `Another beautiful creation! #${img.imageHint.replace(' ', '')} #ImaHomeBake`,
       likes: Math.floor(Math.random() * 200) + 50,
