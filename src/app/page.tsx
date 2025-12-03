@@ -7,25 +7,30 @@ import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { InstagramPost } from '@/components/instagram-post';
 import ScrollReveal from '@/components/scroll-reveal';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { PlaceHolderImages, type ImagePlaceholder } from '@/lib/placeholder-images';
 import { Instagram, Phone, Mail, ArrowRight } from 'lucide-react';
 import { HeroVideo } from '@/components/hero-video';
 import { ProcessSection } from '@/components/process-section';
 import { useLanguage } from '@/context/language-context';
 
+type InstagramPostType = ImagePlaceholder & {
+  caption: string;
+  likes: number;
+  comments: number;
+  isReel?: boolean;
+}
+
 export default function Home() {
   const { t, language } = useLanguage();
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-image');
-  const [instagramPosts, setInstagramPosts] = useState<any[]>([]);
+  const [instagramPosts, setInstagramPosts] = useState<InstagramPostType[]>([]);
 
   useEffect(() => {
     // Generate posts on the client-side to avoid hydration mismatch
     const generatedPosts = PlaceHolderImages.filter(
       (img) => img.id.startsWith('cake-')
     ).map((img, index) => ({
-      id: img.id,
-      imageUrl: img.imageUrl,
-      imageHint: img.imageHint,
+      ...img,
       caption: `Another beautiful creation! #${img.imageHint.replace(' ', '')} #ImaHomeBake`,
       likes: Math.floor(Math.random() * 200) + 50,
       comments: Math.floor(Math.random() * 30) + 5,

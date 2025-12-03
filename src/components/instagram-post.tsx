@@ -10,13 +10,14 @@ interface InstagramPostProps {
     likes: number;
     comments: number;
     isReel?: boolean;
+    postUrl: string;
   };
 }
 
 export function InstagramPost({ post }: InstagramPostProps) {
   return (
     <a
-      href="https://www.instagram.com/ima.homebake"
+      href={post.postUrl}
       target="_blank"
       rel="noopener noreferrer"
       className="group block relative overflow-hidden rounded-lg shadow-lg"
