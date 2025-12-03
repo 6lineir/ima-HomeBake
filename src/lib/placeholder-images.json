@@ -10,7 +10,7 @@
     {
       "id": "hero-cake",
       "description": "A stunning and elegant cake as the hero image",
-      "imageUrl": "https://images.unsplash.com/photo-1736959574670-a8ace9856e1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlbGVnYW50JTIwY2FrZXxlbnwwfHx8fDE3NjQ3NjQ4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1579306240219-a84f997c6776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYWtlciUyMGZyb3N0aW5nJTIwY2FrZXxlbnwwfHx8fDE3NjQ4NzEwNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "elegant cake",
       "postUrl": "https://www.instagram.com/p/C_123456789/"
     },
@@ -87,21 +87,21 @@
     {
       "id": "process-1",
       "description": "High-quality baking ingredients like flour, eggs, and sugar.",
-      "imageUrl": "https://images.unsplash.com/photo-1629910403380-a6a71673e44c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiYWtpbmclMjBpbmdyZWRpZW50c3xlbnwwfHx8fDE3NjQ4NjI2NjF8MA&ixlib=rb-4.1.0&q=80&w=600",
+      "imageUrl": "https://images.unsplash.com/photo-1590080876351-941da357bde6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWtpbmclMjBpbmdyZWRpZW50c3xlbnwwfHx8fDE3NjQ3MzI3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "baking ingredients",
       "postUrl": "https://www.instagram.com/ima.homebake"
     },
     {
       "id": "process-2",
       "description": "A baker's hands skillfully kneading dough on a floured surface.",
-      "imageUrl": "https://images.unsplash.com/photo-1579781329621-6c2b0c39c43b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWtlciUyMGtsZWFkaW5nfGVufDB8fHx8MTc2NDg2MjY3NHww&ixlib=rb-4.1.0&q=80&w=600",
+      "imageUrl": "https://images.unsplash.com/photo-1667343352691-30a8c73fa786?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFrZXIlMjBrbmVhZGluZ3xlbnwwfHx8fDE3NjQ3MzI3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "baker kneading",
       "postUrl": "https://www.instagram.com/ima.homebake"
     },
     {
       "id": "process-3",
       "description": "A beautifully decorated cake being finalized with intricate details.",
-      "imageUrl": "https://images.unsplash.com/photo-1621689233958-c2a524773820?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYWtlJTIwZGVjb3JhdGluZ3xlbnwwfHx8fDE3NjQ4NjI2ODJ8MA&ixlib=rb-4.1.0&q=80&w=600",
+      "imageUrl": "https://images.unsplash.com/photo-1632946992443-a21009cb8cfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYWtlJTIwZGVjb3JhdGluZ3xlbnwwfHx8fDE3NjQ2NTU5NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "cake decorating",
       "postUrl": "https://www.instagram.com/ima.homebake"
     }
