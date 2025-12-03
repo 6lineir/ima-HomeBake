@@ -30,6 +30,7 @@ type InstagramPostType = ImagePlaceholder & {
 export default function Home() {
   const { t, language } = useLanguage();
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-image');
+  const certificateImage = PlaceHolderImages.find((img) => img.id === 'certificate-image');
   const heroImages = PlaceHolderImages.filter(img => ['hero-cake', 'cake-1', 'cake-2', 'cake-3'].includes(img.id));
   const [instagramPosts, setInstagramPosts] = useState<InstagramPostType[]>([]);
 
@@ -164,6 +165,18 @@ export default function Home() {
                       data-ai-hint={aboutImage.imageHint}
                     />
                   )}
+                  {certificateImage && (
+                     <a href={certificateImage.postUrl} target="_blank" rel="noopener noreferrer" className="block">
+                      <Image
+                        src={certificateImage.imageUrl}
+                        alt={certificateImage.description}
+                        width={800}
+                        height={600}
+                        className="rounded-lg shadow-xl object-contain w-full h-auto border p-2"
+                        data-ai-hint={certificateImage.imageHint}
+                      />
+                    </a>
+                  )}
                 </div>
               </ScrollReveal>
               <ScrollReveal delay={200}>
@@ -214,3 +227,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
