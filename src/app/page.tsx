@@ -1,3 +1,4 @@
+'use client';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -6,11 +7,13 @@ import { Footer } from '@/components/footer';
 import { InstagramPost } from '@/components/instagram-post';
 import ScrollReveal from '@/components/scroll-reveal';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Instagram, Phone, Mail, ArrowRight, ChefHat, Spatula, CakeSlice } from 'lucide-react';
+import { Instagram, Phone, Mail, ArrowRight } from 'lucide-react';
 import { HeroVideo } from '@/components/hero-video';
 import { ProcessSection } from '@/components/process-section';
+import { useLanguage } from '@/context/language-context';
 
 export default function Home() {
+  const { t, language } = useLanguage();
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-image');
 
   // We'll use the existing cake images as our instagram posts for now.
@@ -27,7 +30,7 @@ export default function Home() {
 
 
   return (
-    <div className="flex flex-col min-h-screen bg-background">
+    <div dir={language === 'fa' ? 'rtl' : 'ltr'} className={`flex flex-col min-h-screen bg-background ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
       <Header />
 
       <main className="flex-1">
@@ -39,19 +42,19 @@ export default function Home() {
             <ScrollReveal>
               <div className="animate-text-reveal-foreground [text-wrap:balance]" style={{animationDelay: '0.5s'}}>
                 <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl drop-shadow-lg bg-clip-text text-transparent bg-gradient-to-br from-white via-neutral-200 to-white">
-                  Baking Dreams into Reality
+                  {t('heroTitle')}
                 </h1>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={500}>
-              <p className="mt-4 max-w-2xl text-lg md:text-xl font-body drop-shadow-md">
-                Welcome to Ima HomeBake, where every cake is a piece of art, baked with love and the finest ingredients.
+              <p className={`mt-4 max-w-2xl text-lg md:text-xl drop-shadow-md ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
+                {t('heroSubtitle')}
               </p>
             </ScrollReveal>
             <ScrollReveal delay={700}>
               <Button asChild size="lg" className="mt-8">
                 <Link href="#gallery">
-                  View Our Creations <ArrowRight className="ml-2 h-5 w-5" />
+                  {t('heroButton')} <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
             </ScrollReveal>
@@ -65,13 +68,13 @@ export default function Home() {
         <section id="gallery" className="py-16 sm:py-24 bg-secondary">
           <div className="container mx-auto px-4">
             <ScrollReveal className="text-center mb-12">
-              <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">Follow Our Journey on Instagram</h2>
-              <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-                See our latest creations and behind-the-scenes moments.
+              <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">{t('instagramTitle')}</h2>
+              <p className={`mt-4 max-w-2xl mx-auto text-lg text-muted-foreground ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
+                {t('instagramSubtitle')}
               </p>
                <Button asChild variant="outline" className="mt-6">
                 <a href="https://www.instagram.com/ima.homebake" target="_blank" rel="noopener noreferrer">
-                  <Instagram className="mr-2 h-5 w-5" /> Follow @ima.homebake
+                  <Instagram className="mr-2 h-5 w-5" /> {t('followUs')}
                 </a>
               </Button>
             </ScrollReveal>
@@ -103,13 +106,13 @@ export default function Home() {
               </ScrollReveal>
               <ScrollReveal delay={200}>
                 <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">
-                  From Passion to Profession
+                  {t('aboutTitle')}
                 </h2>
-                <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-                  Ima HomeBake started in a small kitchen with a big dream: to share the joy of delicious, homemade cakes. My name is Ima, and my passion for baking has been a lifelong journey. I pour my heart into every creation, combining traditional recipes with modern artistry to create cakes that are as beautiful as they are tasty.
+                <p className={`mt-6 text-lg text-muted-foreground leading-relaxed ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
+                  {t('aboutParagraph1')}
                 </p>
-                <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
-                  Using only the finest ingredients, I ensure that every bite is a moment of pure bliss. Thank you for letting me be a part of your celebrations.
+                <p className={`mt-4 text-lg text-muted-foreground leading-relaxed ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
+                  {t('aboutParagraph2')}
                 </p>
               </ScrollReveal>
             </div>
@@ -120,9 +123,9 @@ export default function Home() {
         <section id="contact" className="py-16 sm:py-24 bg-secondary">
           <div className="container mx-auto px-4 text-center">
             <ScrollReveal>
-              <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">Get in Touch</h2>
-              <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-                Have a question or want to order a custom cake? I'd love to hear from you.
+              <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">{t('contactTitle')}</h2>
+              <p className={`mt-4 max-w-2xl mx-auto text-lg text-muted-foreground ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
+                {t('contactSubtitle')}
               </p>
             </ScrollReveal>
             <ScrollReveal delay={200}>

@@ -6,36 +6,39 @@ import { PlaceHolderImages } from '@/lib/placeholder-images';
 import ScrollReveal from './scroll-reveal';
 import { ChefHat, Wand2, CakeSlice } from 'lucide-react';
 import './process-section.css';
-
-const processSteps = [
-  {
-    icon: ChefHat,
-    title: 'Finest Ingredients',
-    description: 'We start with the highest quality ingredients, sourced for freshness and flavor.',
-    imageId: 'process-1',
-  },
-  {
-    icon: Wand2,
-    title: 'Expert Craftsmanship',
-    description: 'Each cake is skillfully crafted by hand, with passion and precision in every detail.',
-    imageId: 'process-2',
-  },
-  {
-    icon: CakeSlice,
-    title: 'Artistic Finishing',
-    description: 'The final touch is a work of art, designed to be as beautiful as it is delicious.',
-    imageId: 'process-3',
-  },
-];
+import { useLanguage } from '@/context/language-context';
 
 export function ProcessSection() {
+    const { t, language } = useLanguage();
+
+    const processSteps = [
+        {
+          icon: ChefHat,
+          title: t('processStep1Title'),
+          description: t('processStep1Desc'),
+          imageId: 'process-1',
+        },
+        {
+          icon: Wand2,
+          title: t('processStep2Title'),
+          description: t('processStep2Desc'),
+          imageId: 'process-2',
+        },
+        {
+          icon: CakeSlice,
+          title: t('processStep3Title'),
+          description: t('processStep3Desc'),
+          imageId: 'process-3',
+        },
+      ];
+
   return (
     <section id="process" className="py-16 sm:py-24 bg-background">
       <div className="container mx-auto px-4">
         <ScrollReveal className="text-center mb-12">
-          <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">Our Artful Process</h2>
-          <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            From our kitchen to your celebration, every step is a labor of love.
+          <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">{t('processTitle')}</h2>
+          <p className={`mt-4 max-w-2xl mx-auto text-lg text-muted-foreground ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
+            {t('processSubtitle')}
           </p>
         </ScrollReveal>
 
@@ -61,7 +64,7 @@ export function ProcessSection() {
                     <step.icon className="process-icon" />
                   </div>
                   <h3 className="process-title">{step.title}</h3>
-                  <p className="process-description">{step.description}</p>
+                  <p className={`process-description ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>{step.description}</p>
                 </div>
               </div>
             );

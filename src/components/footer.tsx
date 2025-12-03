@@ -1,8 +1,11 @@
+'use client';
 import { Instagram, Phone, Mail } from 'lucide-react';
 import Link from 'next/link';
 import { Logo } from './logo';
+import { useLanguage } from '@/context/language-context';
 
 export function Footer() {
+  const { t, language } = useLanguage();
   return (
     <footer className="bg-secondary/50">
       <div className="container mx-auto px-4 py-8">
@@ -11,7 +14,7 @@ export function Footer() {
             <Logo />
             <div>
               <p className="font-headline text-2xl font-bold">Ima HomeBake</p>
-              <p className="text-sm text-muted-foreground">Handcrafted with love.</p>
+              <p className={`text-sm text-muted-foreground ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>{t('footerSlogan')}</p>
             </div>
           </div>
           <div className="flex gap-6">
@@ -27,7 +30,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-6 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Ima HomeBake. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} {t('footerRights')}</p>
         </div>
       </div>
     </footer>

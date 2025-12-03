@@ -5,17 +5,18 @@ import Link from 'next/link';
 import { Logo } from '@/components/logo';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu } from 'lucide-react';
+import { Menu, Globe } from 'lucide-react';
 import { cn } from '@/lib/utils';
-
-const navLinks = [
-  { href: '#process', label: 'Our Process' },
-  { href: '#gallery', label: 'Gallery' },
-  { href: '#about', label: 'About' },
-  { href: '#contact', label: 'Contact' },
-];
+import { useLanguage } from '@/context/language-context';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu"
 
 export function Header() {
+  const { t, language, setLanguage } = useLanguage();
   const [scrolled, setScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -28,6 +29,17 @@ export function Header() {
   }, []);
 
   const closeMenu = () => setIsMobileMenuOpen(false);
+
+  const navLinks = [
+    { href: '#process', label: t('navProcess') },
+    { href: '#gallery', label: t('navGallery') },
+    { href: '#about', label: t('navAbout') },
+    { href: '#contact', label: t('navContact') },
+  ];
+
+  const handleLanguageChange = (lang: 'en' | 'fa') => {
+    setLanguage(lang);
+  };
 
   return (
     <header
@@ -50,15 +62,39 @@ export function Header() {
             <Link 
               key={link.href} 
               href={link.href} 
-              className={cn('text-lg font-medium transition-colors hover:text-primary', scrolled ? 'text-foreground/80 hover:text-primary' : 'text-white hover:text-white/80')}
+              className={cn('text-lg transition-colors hover:text-primary', scrolled ? 'text-foreground/80 hover:text-primary' : 'text-white hover:text-white/80', language === 'fa' ? 'font-vazir' : 'font-medium' )}
             >
               {link.label}
             </Link>
           ))}
+           <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <Button variant="ghost" size="icon" className={cn(scrolled ? 'text-foreground' : 'text-white', 'hover:bg-white/10')}>
+                <Globe className="h-6 w-6" />
+                <span className="sr-only">Change language</span>
+              </Button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end">
+              <DropdownMenuItem onClick={() => handleLanguageChange('en')}>English</DropdownMenuItem>
+              <DropdownMenuItem onClick={() => handleLanguageChange('fa')}>فارسی</DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
         </nav>
 
         {/* Mobile Nav */}
-        <div className="md:hidden">
+        <div className="md:hidden flex items-center gap-2">
+           <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <Button variant="ghost" size="icon" className={cn(scrolled ? 'text-foreground' : 'text-white', 'hover:bg-white/10')}>
+                <Globe className="h-6 w-6" />
+                <span className="sr-only">Change language</span>
+              </Button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent align="end">
+              <DropdownMenuItem onClick={() => handleLanguageChange('en')}>English</DropdownMenuItem>
+              <DropdownMenuItem onClick={() => handleLanguageChange('fa')}>فارسی</DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon" className={cn(scrolled ? 'text-foreground' : 'text-white', 'hover:bg-white/10')}>
@@ -76,7 +112,7 @@ export function Header() {
                   <Link
                     key={link.href}
                     href={link.href}
-                    className="text-xl font-medium"
+                    className={`text-xl ${language === 'fa' ? 'font-vazir' : 'font-medium'}`}
                     onClick={closeMenu}
                   >
                     {link.label}
