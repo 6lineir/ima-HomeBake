@@ -1,4 +1,5 @@
 'use client';
+import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
@@ -15,22 +16,26 @@ import { useLanguage } from '@/context/language-context';
 export default function Home() {
   const { t, language } = useLanguage();
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-image');
+  const [instagramPosts, setInstagramPosts] = useState<any[]>([]);
 
-  // We'll use the existing cake images as our instagram posts for now.
-  const instagramPosts = PlaceHolderImages.filter(
-    (img) => img.id.startsWith('cake-')
-  ).map((img) => ({
-    id: img.id,
-    imageUrl: img.imageUrl,
-    imageHint: img.imageHint,
-    caption: `Another beautiful creation! #${img.imageHint.replace(' ', '')} #ImaHomeBake`,
-    likes: Math.floor(Math.random() * 200) + 50,
-    comments: Math.floor(Math.random() * 30) + 5,
-  }));
+  useEffect(() => {
+    // Generate posts on the client-side to avoid hydration mismatch
+    const generatedPosts = PlaceHolderImages.filter(
+      (img) => img.id.startsWith('cake-')
+    ).map((img) => ({
+      id: img.id,
+      imageUrl: img.imageUrl,
+      imageHint: img.imageHint,
+      caption: `Another beautiful creation! #${img.imageHint.replace(' ', '')} #ImaHomeBake`,
+      likes: Math.floor(Math.random() * 200) + 50,
+      comments: Math.floor(Math.random() * 30) + 5,
+    }));
+    setInstagramPosts(generatedPosts);
+  }, []);
 
 
   return (
-    <div dir={language === 'fa' ? 'rtl' : 'ltr'} className={`flex flex-col min-h-screen bg-background ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
+    <div dir={language === 'fa' ? 'rtl' : 'ltr'} className={`flex flex-col min-h-screen bg-background`}>
       <Header />
 
       <main className="flex-1">
