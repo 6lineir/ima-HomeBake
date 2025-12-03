@@ -30,6 +30,7 @@ type InstagramPostType = ImagePlaceholder & {
 export default function Home() {
   const { t, language } = useLanguage();
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-image');
+  const certificateImage = PlaceHolderImages.find((img) => img.id === 'certificate');
   const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-cake');
   const [instagramPosts, setInstagramPosts] = useState<InstagramPostType[]>([]);
 
@@ -130,16 +131,30 @@ export default function Home() {
           <div className="container mx-auto px-4">
             <div className="grid md:grid-cols-2 gap-12 items-center">
               <ScrollReveal>
-                {aboutImage && (
-                  <Image
-                    src={aboutImage.imageUrl}
-                    alt="Ima, the baker"
-                    width={800}
-                    height={600}
-                    className="rounded-lg shadow-xl object-cover aspect-square md:aspect-[4/3]"
-                    data-ai-hint={aboutImage.imageHint}
-                  />
-                )}
+                <div className="grid grid-cols-1 gap-8">
+                  {aboutImage && (
+                    <Image
+                      src={aboutImage.imageUrl}
+                      alt="Ima, the baker"
+                      width={800}
+                      height={600}
+                      className="rounded-lg shadow-xl object-cover w-full aspect-[4/3]"
+                      data-ai-hint={aboutImage.imageHint}
+                    />
+                  )}
+                  {certificateImage && (
+                    <a href={certificateImage.imageUrl} target="_blank" rel="noopener noreferrer">
+                      <Image
+                        src={certificateImage.imageUrl}
+                        alt="Food Handler Certificate"
+                        width={800}
+                        height={600}
+                        className="rounded-lg shadow-xl object-contain w-full border-2 border-border p-2"
+                        data-ai-hint={certificateImage.imageHint}
+                      />
+                    </a>
+                  )}
+                </div>
               </ScrollReveal>
               <ScrollReveal delay={200}>
                 <h2 className={`text-4xl md:text-5xl font-bold text-foreground ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>

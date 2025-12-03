@@ -85,6 +85,13 @@
       "postUrl": "https://www.instagram.com/ima.homebake"
     },
     {
+      "id": "certificate",
+      "description": "Food Handler Certificate for Ima DolatabadiFarahani",
+      "imageUrl": "https://storage.googleapis.com/stabl-agent-assests/173367/PROBE_IT_FOD_SAFETY_TRAINING_AND_CERTIFICATION__Probe_It_Food_Safety_is_proud_to_award_the_title_of_Certified_Food_Handler_to_Ima_DolatabadiFarahani_On_recognition_of_successful_completion_of_the_Food_Handler_Certification_Program_that_meets_the_requirements_of_all_provincial_governments_in_Canada._Certificate_Date_September_14_2025_Expiry_Date_September_13_2030_Certificate_Number_6SPqXACOJF_VERIFY_THIS_CERTIFICATE_www.probeit.ca_verify-certificate_Stika_Chief_Executive_Officer.png",
+      "imageHint": "food safety certificate",
+      "postUrl": "https://www.probeit.ca/verify-certificate"
+    },
+    {
       "id": "process-1",
       "description": "High-quality baking ingredients like flour, eggs, and sugar.",
       "imageUrl": "https://images.unsplash.com/photo-1590080876351-941da357bde6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWtpbmclMjBpbmdyZWRpZW50c3xlbnwwfHx8fDE3NjQ3MzI3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
