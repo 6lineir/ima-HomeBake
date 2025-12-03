@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "logo",
+      "description": "Ima HomeBake Logo",
+      "imageUrl": "https://images.unsplash.com/photo-1735236670519-d2d7f68a4194?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYWtlciUyMGxvZ298ZW58MHx8fHwxNzY0NzY0ODY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baker logo"
+    },
+    {
+      "id": "hero-cake",
+      "description": "A stunning and elegant cake as the hero image",
+      "imageUrl": "https://images.unsplash.com/photo-1736959574670-a8ace9856e1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlbGVnYW50JTIwY2FrZXxlbnwwfHx8fDE3NjQ3NjQ4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elegant cake"
+    },
+    {
+      "id": "cake-1",
+      "description": "A beautiful pink cake decorated with macarons.",
+      "imageUrl": "https://images.unsplash.com/photo-1694496982785-11c52c0f60b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwaW5rJTIwY2FrZXxlbnwwfHx8fDE3NjQ3NjQ4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pink cake"
+    },
+    {
+      "id": "cake-2",
+      "description": "A classic white cake adorned with fresh flowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1628601911129-1cd358c28112?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmxvcmFsJTIwY2FrZXxlbnwwfHx8fDE3NjQ3NjQ4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "floral cake"
+    },
+    {
+      "id": "cake-3",
+      "description": "A rich chocolate cake with a glossy drip effect.",
+      "imageUrl": "https://images.unsplash.com/photo-1626263468007-a9e0cf83f1ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaG9jb2xhdGUlMjBjYWtlfGVufDB8fHx8MTc2NDcyMTgxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate cake"
+    },
+    {
+      "id": "cake-4",
+      "description": "A multi-tiered cake suitable for weddings.",
+      "imageUrl": "https://images.unsplash.com/photo-1503525642560-ecca5e2e49e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3ZWRkaW5nJTIwY2FrZXxlbnwwfHx8fDE3NjQ3NDAxNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding cake"
+    },
+    {
+      "id": "cake-5",
+      "description": "A fun cake with cartoon characters on it.",
+      "imageUrl": "https://images.unsplash.com/photo-1671851582844-17a1bfc8f749?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYXJ0b29uJTIwY2FrZXxlbnwwfHx8fDE3NjQ3NjQ4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cartoon cake"
+    },
+    {
+      "id": "cake-6",
+      "description": "A cake with a simple and minimalist design.",
+      "imageUrl": "https://images.unsplash.com/photo-1702323213511-5fcdb27738d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWluaW1hbGlzdCUyMGNha2V8ZW58MHx8fHwxNzY0NzY0ODY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist cake"
+    },
+    {
+      "id": "about-image",
+      "description": "A portrait of the baker, Ima.",
+      "imageUrl": "https://images.unsplash.com/photo-1741217737063-2f036463c63d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYWtlciUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDc2NDg2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baker portrait"
+    }
+  ]
 }

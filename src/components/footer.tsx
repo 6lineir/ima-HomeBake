@@ -1,0 +1,35 @@
+import { Instagram, Phone, Mail } from 'lucide-react';
+import Link from 'next/link';
+import { Logo } from './logo';
+
+export function Footer() {
+  return (
+    <footer className="bg-secondary/50">
+      <div className="container mx-auto px-4 py-8">
+        <div className="flex flex-col md:flex-row justify-between items-center gap-8">
+          <div className="flex items-center gap-3">
+            <Logo />
+            <div>
+              <p className="font-headline text-2xl font-bold">Ima HomeBake</p>
+              <p className="text-sm text-muted-foreground">Handcrafted with love.</p>
+            </div>
+          </div>
+          <div className="flex gap-6">
+            <a href="https://www.instagram.com/ima.homebake" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-muted-foreground transition-colors hover:text-primary">
+              <Instagram className="h-7 w-7" />
+            </a>
+            <a href="tel:+1234567890" aria-label="Phone" className="text-muted-foreground transition-colors hover:text-primary">
+              <Phone className="h-7 w-7" />
+            </a>
+            <a href="mailto:hello@imahomebake.com" aria-label="Email" className="text-muted-foreground transition-colors hover:text-primary">
+              <Mail className="h-7 w-7" />
+            </a>
+          </div>
+        </div>
+        <div className="mt-8 border-t border-border pt-6 text-center text-sm text-muted-foreground">
+          <p>&copy; {new Date().getFullYear()} Ima HomeBake. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  );
+}
