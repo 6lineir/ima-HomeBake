@@ -2,6 +2,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { LanguageProvider } from '@/context/language-context';
 import type { Metadata } from 'next';
+import { CursorGlow } from '@/components/cursor-glow';
 
 export const metadata: Metadata = {
   title: 'Ima HomeBake Showcase',
@@ -15,6 +16,7 @@ export default function RootLayout({
 }>) {
   return (
     <LanguageProvider>
+      <CursorGlow />
       {children}
       <Toaster />
     </LanguageProvider>

@@ -17,91 +17,91 @@
     {
       "id": "cake-1",
       "description": "A beautiful pink cake decorated with macarons.",
-      "imageUrl": "https://images.unsplash.com/photo-1694496982785-11c52c0f60b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwaW5rJTIwY2FrZXxlbnwwfHx8fDE3NjQ3NjQ4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=1050&q=80",
       "imageHint": "pink cake",
       "postUrl": "https://www.instagram.com/p/C-J3l-yP-sA/"
     },
     {
       "id": "cake-2",
       "description": "A classic white cake adorned with fresh flowers.",
-      "imageUrl": "https://images.unsplash.com/photo-1628601911129-1cd358c28112?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmxvcmFsJTIwY2FrZXxlbnwwfHx8fDE3NjQ3NjQ4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1616690710400-a15d716d5a63?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=1050&q=80",
       "imageHint": "floral cake",
       "postUrl": "https://www.instagram.com/p/C-A4n-iS-jG/"
     },
     {
       "id": "cake-3",
       "description": "A rich chocolate cake with a glossy drip effect.",
-      "imageUrl": "https://images.unsplash.com/photo-1626263468007-a9e0cf83f1ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjaG9jb2xhdGUlMjBjYWtlfGVufDB8fHx8MTc2NDcyMTgxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=1080&q=80",
       "imageHint": "chocolate cake",
       "postUrl": "https://www.instagram.com/p/C9_p-q4y-Z0/"
     },
     {
       "id": "cake-4",
-      "description": "A multi-tiered cake suitable for weddings.",
-      "imageUrl": "https://images.unsplash.com/photo-1503525642560-ecca5e2e49e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3ZWRkaW5nJTIwY2FrZXxlbnwwfHx8fDE3NjQ3NDAxNzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "wedding cake",
+      "description": "A delicious looking cookie.",
+      "imageUrl": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=764&q=80",
+      "imageHint": "delicious cookie",
       "postUrl": "https://www.instagram.com/p/C99Q-x_y-b8/"
     },
     {
       "id": "cake-5",
-      "description": "A fun cake with cartoon characters on it.",
-      "imageUrl": "https://images.unsplash.com/photo-1671851582844-17a1bfc8f749?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjYXJ0b29uJTIwY2FrZXxlbnwwfHx8fDE3NjQ3NjQ4Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cartoon cake",
+      "description": "A stack of chocolate chip cookies.",
+      "imageUrl": "https://images.unsplash.com/photo-1590080876351-941da357bde6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWtpbmclMjBpbmdyZWRpZW50c3xlbnwwfHx8fDE3NjQ3MzI3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate cookie",
       "postUrl": "https://www.instagram.com/p/C96s-Tky-eH/"
     },
     {
       "id": "cake-6",
       "description": "A cake with a simple and minimalist design.",
-      "imageUrl": "https://images.unsplash.com/photo-1702323213511-5fcdb27738d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWluaW1hbGlzdCUyMGNha2V8ZW58MHx8fHwxNzY0NzY0ODY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1627834377411-8da5f4f8993a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=687&q=80",
       "imageHint": "minimalist cake",
       "postUrl": "https://www.instagram.com/p/C94C-vFy-dF/"
     },
     {
       "id": "cake-7",
       "description": "A vibrant rainbow-layered cake.",
-      "imageUrl": "https://images.unsplash.com/photo-1627309325513-39b057f897d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxyYWluYm93JTIwY2FrZXxlbnwwfHx8fDE3NjQ4OTI4NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1614707267537-b85aaf00c8b7?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=687&q=80",
       "imageHint": "rainbow cake",
       "postUrl": "https://www.instagram.com/p/C91g-fWy-P_/"
     },
     {
       "id": "cake-8",
       "description": "A rustic-style naked cake with berries.",
-      "imageUrl": "https://images.unsplash.com/photo-1599895821010-388a14352b27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxydXN0aWMlMjBjYWtlfGVufDB8fHx8MTc2NDg5Mjg1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b1P?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=687&q=80",
       "imageHint": "rustic cake",
       "postUrl": "https://www.instagram.com/p/C9y3-gRy-Zq/"
     },
     {
       "id": "cake-9",
       "description": "A luxurious red velvet cake slice.",
-      "imageUrl": "https://images.unsplash.com/photo-1616032179888-de882b53ebc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyZWQlMjB2ZWx2ZXQlMjBjYWtlfGVufDB8fHx8MTc2NDg5Mjg1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1604413191066-4dd207f36ab2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=687&q=80",
       "imageHint": "red velvet",
       "postUrl": "https://www.instagram.com/p/C9wK-tIy-Xc/"
     },
     {
       "id": "about-image",
       "description": "A portrait of the baker, Ima.",
-      "imageUrl": "https://images.unsplash.com/photo-1741217737063-2f036463c63d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYWtlciUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDc2NDg2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1563180269-14f16b230482?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiYWtlciUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDc2NDg2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "baker portrait",
       "postUrl": "https://www.instagram.com/ima.homebake"
     },
     {
       "id": "process-1",
       "description": "High-quality baking ingredients like flour, eggs, and sugar.",
-      "imageUrl": "https://images.unsplash.com/photo-1646405530904-a48b466d8340?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFraW5nJTIwaW5ncmVkaWVudHN8ZW58MHx8fHwxNzY0NzMyNzE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1590080876351-941da357bde6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYWtpbmclMjBpbmdyZWRpZW50c3xlbnwwfHx8fDE3NjQ3MzI3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "baking ingredients",
       "postUrl": "https://www.instagram.com/ima.homebake"
     },
     {
       "id": "process-2",
       "description": "A baker's hands skillfully kneading dough on a floured surface.",
-      "imageUrl": "https://images.unsplash.com/photo-1716237388463-14fdbfc0ca5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYWtlciUyMGtuZWFkaW5nfGVufDB8fHx8MTc2NDczMjcxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1667343352691-30a8c73fa786?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFrZXIlMjBrbmVhZGluZ3xlbnwwfHx8fDE3NjQ3MzI3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "baker kneading",
       "postUrl": "https://www.instagram.com/ima.homebake"
     },
     {
       "id": "process-3",
       "description": "A beautifully decorated cake being finalized with intricate details.",
-      "imageUrl": "https://images.unsplash.com/photo-1725524090474-16bb5f5ea238?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FrZSUyMGRlY29yYXRpbmd8ZW58MHx8fHwxNzY0NjU1OTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1632946992443-a21009cb8cfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYWtlJTIwZGVjb3JhdGluZ3xlbnwwfHx8fDE3NjQ2NTU5NjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "cake decorating",
       "postUrl": "https://www.instagram.com/ima.homebake"
     }

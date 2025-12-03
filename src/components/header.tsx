@@ -1,4 +1,3 @@
-
 'use client';
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
@@ -45,14 +44,14 @@ export function Header() {
   return (
     <header
       className={cn(
-        'fixed top-0 z-50 w-full transition-all duration-300',
-        scrolled ? 'bg-background/95 backdrop-blur-sm shadow-lg' : 'bg-black/20 backdrop-blur-sm'
+        'fixed top-0 z-40 w-full transition-all duration-300',
+        scrolled ? 'bg-background/80 backdrop-blur-lg shadow-md' : 'bg-transparent backdrop-blur-sm'
       )}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
         <Link href="/" className="flex items-center gap-3" onClick={closeMenu}>
           <Logo />
-          <span className={cn('text-2xl font-bold', scrolled ? 'text-foreground' : 'text-white', language === 'fa' ? 'font-lalezar' : 'font-headline')}>
+          <span className={cn('text-2xl font-bold text-white', language === 'fa' ? 'font-lalezar' : 'font-headline')}>
             Ima HomeBake
           </span>
         </Link>
@@ -64,18 +63,17 @@ export function Header() {
               key={link.href} 
               href={link.href} 
               className={cn(
-                'text-lg transition-colors hover:text-primary', 
-                scrolled ? 'text-foreground/80 hover:text-primary' : 'text-white/90 hover:text-white', 
+                'text-lg text-white/90 transition-colors hover:text-white', 
                 language === 'fa' ? 'font-vazir' : 'font-medium' 
               )}
-              style={{ textShadow: scrolled ? 'none' : '0 1px 3px rgba(0,0,0,0.2)' }}
+              style={{ textShadow: '0 1px 3px rgba(0,0,0,0.4)' }}
             >
               {link.label}
             </Link>
           ))}
            <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <Button variant="ghost" size="icon" className={cn(scrolled ? 'text-foreground/80' : 'text-white/90', 'hover:bg-white/10 hover:text-white')}>
+              <Button variant="ghost" size="icon" className='text-white/90 hover:bg-white/10 hover:text-white'>
                 <Globe className="h-6 w-6" />
                 <span className="sr-only">Change language</span>
               </Button>
@@ -91,7 +89,7 @@ export function Header() {
         <div className="md:hidden flex items-center gap-2">
            <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <Button variant="ghost" size="icon" className={cn(scrolled ? 'text-foreground' : 'text-white', 'hover:bg-white/10')}>
+              <Button variant="ghost" size="icon" className='text-white hover:bg-white/10'>
                 <Globe className="h-6 w-6" />
                 <span className="sr-only">Change language</span>
               </Button>
@@ -103,7 +101,7 @@ export function Header() {
           </DropdownMenu>
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon" className={cn(scrolled ? 'text-foreground' : 'text-white', 'hover:bg-white/10')}>
+              <Button variant="ghost" size="icon" className='text-white hover:bg-white/10'>
                 <Menu className="h-6 w-6" />
                 <span className="sr-only">Open menu</span>
               </Button>
