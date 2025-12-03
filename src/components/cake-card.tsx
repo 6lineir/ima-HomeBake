@@ -6,7 +6,7 @@ export function CakeCard({ cake }: { cake: Cake }) {
   return (
     <Card className="w-full overflow-hidden transition-all duration-300 ease-in-out hover:shadow-xl hover:-translate-y-2 group">
       <CardHeader className="p-0">
-        <div className="aspect-[3/4] relative overflow-hidden">
+        <div className="aspect-[4/5] relative overflow-hidden">
           <Image
             src={cake.imageUrl}
             alt={cake.name}

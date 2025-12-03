@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
-import { CakeCard } from '@/components/cake-card';
+import { InstagramPost } from '@/components/instagram-post';
 import ScrollReveal from '@/components/scroll-reveal';
 import { PlaceHolderImages, type ImagePlaceholder } from '@/lib/placeholder-images';
 import type { Cake } from '@/types';
@@ -13,55 +13,18 @@ export default function Home() {
   const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-cake');
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-image');
 
-  const cakeDetails: Omit<Cake, 'imageUrl' | 'imageHint'>[] = [
-    {
-      id: 'cake-1',
-      name: 'Pink Macaron Delight',
-      price: '$55.00',
-      description: 'Layers of vanilla sponge with a raspberry cream filling, adorned with pink macarons.',
-    },
-    {
-      id: 'cake-2',
-      name: 'Classic White Floral',
-      price: '$75.00',
-      description: 'An elegant white cake decorated with fresh, seasonal flowers. Perfect for any celebration.',
-    },
-    {
-      id: 'cake-3',
-      name: 'Chocolate Drip Dream',
-      price: '$60.00',
-      description: 'A rich chocolate cake with a decadent dark chocolate drip and assorted chocolate toppings.',
-    },
-    {
-      id: 'cake-4',
-      name: 'Tiered Celebration Cake',
-      price: '$150.00',
-      description: 'A stunning multi-tiered cake, customizable for weddings, anniversaries, and big events.',
-    },
-    {
-      id: 'cake-5',
-      name: 'Whimsical Creation',
-      price: '$65.00',
-      description: 'Bring your favorite characters to life with our fun and creative cartoon-themed cakes.',
-    },
-    {
-      id: 'cake-6',
-      name: 'Minimalist Elegance',
-      price: '$50.00',
-      description: 'A simple yet beautiful cake with clean lines and a touch of modern design.',
-    },
-  ];
+  // We'll use the existing cake images as our instagram posts for now.
+  const instagramPosts = PlaceHolderImages.filter(
+    (img) => img.id.startsWith('cake-')
+  ).map((img, index) => ({
+    id: img.id,
+    imageUrl: img.imageUrl,
+    imageHint: img.imageHint,
+    caption: `Another beautiful creation! #${img.imageHint.replace(' ', '')} #ImaHomeBake`,
+    likes: Math.floor(Math.random() * 200) + 50,
+    comments: Math.floor(Math.random() * 30) + 5,
+  }));
 
-  const cakes: Cake[] = cakeDetails
-    .map((cakeInfo) => {
-      const image = PlaceHolderImages.find((img) => img.id === cakeInfo.id);
-      return {
-        ...cakeInfo,
-        imageUrl: image?.imageUrl || '',
-        imageHint: image?.imageHint || '',
-      };
-    })
-    .filter((cake) => cake.imageUrl);
 
   return (
     <div className="flex flex-col min-h-screen bg-background">
@@ -102,19 +65,24 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Cake Showcase Section */}
+        {/* Instagram Gallery Section */}
         <section id="gallery" className="py-16 sm:py-24">
           <div className="container mx-auto px-4">
             <ScrollReveal className="text-center mb-12">
-              <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">Our Creations</h2>
+              <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">Follow Our Journey on Instagram</h2>
               <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-                Each cake is a unique masterpiece, crafted to make your special moments even sweeter.
+                See our latest creations and behind-the-scenes moments.
               </p>
+               <Button asChild variant="outline" className="mt-6">
+                <a href="https://www.instagram.com/ima.homebake" target="_blank" rel="noopener noreferrer">
+                  <Instagram className="mr-2 h-5 w-5" /> Follow @ima.homebake
+                </a>
+              </Button>
             </ScrollReveal>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-              {cakes.map((cake, index) => (
-                <ScrollReveal key={cake.id} delay={index * 100}>
-                  <CakeCard cake={cake} />
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {instagramPosts.map((post, index) => (
+                <ScrollReveal key={post.id} delay={index * 100}>
+                  <InstagramPost post={post} />
                 </ScrollReveal>
               ))}
             </div>
