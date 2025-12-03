@@ -9,7 +9,6 @@ import { InstagramPost } from '@/components/instagram-post';
 import ScrollReveal from '@/components/scroll-reveal';
 import { PlaceHolderImages, type ImagePlaceholder } from '@/lib/placeholder-images';
 import { Instagram, Phone, Mail, ArrowRight } from 'lucide-react';
-import { HeroVideo } from '@/components/hero-video';
 import { ProcessSection } from '@/components/process-section';
 import { useLanguage } from '@/context/language-context';
 import {
@@ -31,6 +30,7 @@ type InstagramPostType = ImagePlaceholder & {
 export default function Home() {
   const { t, language } = useLanguage();
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-image');
+  const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-cake');
   const [instagramPosts, setInstagramPosts] = useState<InstagramPostType[]>([]);
 
   useEffect(() => {
@@ -54,8 +54,10 @@ export default function Home() {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative h-[90vh] min-h-[600px] w-full flex items-center justify-center text-center text-white overflow-hidden">
-          <HeroVideo />
+        <section
+          className="relative h-[90vh] min-h-[600px] w-full flex items-center justify-center text-center text-white overflow-hidden parallax-bg"
+          style={{ backgroundImage: heroImage ? `url(${heroImage.imageUrl})` : '' }}
+        >
           <div className="absolute inset-0 bg-black/50 z-10" />
           <div className="relative z-20 flex flex-col items-center px-4">
             <ScrollReveal>
