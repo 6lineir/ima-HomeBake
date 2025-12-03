@@ -62,7 +62,7 @@ export default function Home() {
           <div className="relative z-20 flex flex-col items-center px-4">
             <ScrollReveal>
               <div className="animate-text-reveal-foreground [text-wrap:balance]" style={{animationDelay: '0.5s'}}>
-                <h1 className="font-headline text-5xl md:text-7xl lg:text-8xl drop-shadow-lg bg-clip-text text-transparent bg-gradient-to-br from-white via-neutral-200 to-white">
+                <h1 className={`text-5xl md:text-7xl lg:text-8xl drop-shadow-lg bg-clip-text text-transparent bg-gradient-to-br from-white via-neutral-200 to-white ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>
                   {t('heroTitle')}
                 </h1>
               </div>
@@ -73,7 +73,7 @@ export default function Home() {
               </p>
             </ScrollReveal>
             <ScrollReveal delay={700}>
-              <Button asChild size="lg" className="mt-8">
+              <Button asChild size="lg" className={`mt-8 ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
                 <Link href="#gallery">
                   {t('heroButton')} <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
@@ -89,11 +89,11 @@ export default function Home() {
         <section id="gallery" className="py-16 sm:py-24 bg-secondary">
           <div className="container mx-auto px-4">
             <ScrollReveal className="text-center mb-12">
-              <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">{t('instagramTitle')}</h2>
+              <h2 className={`text-4xl md:text-5xl font-bold text-foreground ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>{t('instagramTitle')}</h2>
               <p className={`mt-4 max-w-2xl mx-auto text-lg text-muted-foreground ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
                 {t('instagramSubtitle')}
               </p>
-               <Button asChild variant="outline" className="mt-6">
+               <Button asChild variant="outline" className={`mt-6 ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
                 <a href="https://www.instagram.com/ima.homebake" target="_blank" rel="noopener noreferrer">
                   <Instagram className="mr-2 h-5 w-5" /> {t('followUs')}
                 </a>
@@ -142,7 +142,7 @@ export default function Home() {
                 )}
               </ScrollReveal>
               <ScrollReveal delay={200}>
-                <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">
+                <h2 className={`text-4xl md:text-5xl font-bold text-foreground ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>
                   {t('aboutTitle')}
                 </h2>
                 <p className={`mt-6 text-lg text-muted-foreground leading-relaxed ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
@@ -160,7 +160,7 @@ export default function Home() {
         <section id="contact" className="py-16 sm:py-24 bg-secondary">
           <div className="container mx-auto px-4 text-center">
             <ScrollReveal>
-              <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">{t('contactTitle')}</h2>
+              <h2 className={`text-4xl md:text-5xl font-bold text-foreground ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>{t('contactTitle')}</h2>
               <p className={`mt-4 max-w-2xl mx-auto text-lg text-muted-foreground ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
                 {t('contactSubtitle')}
               </p>
@@ -169,15 +169,15 @@ export default function Home() {
               <div className="mt-10 flex flex-wrap justify-center gap-8 md:gap-12">
                 <a href="https://www.instagram.com/ima.homebake" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 group">
                   <Instagram className="h-8 w-8 text-primary" />
-                  <span className="text-lg font-medium group-hover:underline">@ima.homebake</span>
+                  <span className={`text-lg font-medium group-hover:underline ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>@ima.homebake</span>
                 </a>
                 <a href="mailto:hello@imahomebake.com" className="flex items-center gap-3 group">
                   <Mail className="h-8 w-8 text-primary" />
-                  <span className="text-lg font-medium group-hover:underline">hello@imahomebake.com</span>
+                  <span className={`text-lg font-medium group-hover:underline ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>hello@imahomebake.com</span>
                 </a>
                 <a href="tel:+1-234-567-890" className="flex items-center gap-3 group">
                   <Phone className="h-8 w-8 text-primary" />
-                  <span className="text-lg font-medium group-hover:underline">+1 (234) 567-890</span>
+                  <span className={`text-lg font-medium group-hover:underline ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>+1 (234) 567-890</span>
                 </a>
               </div>
             </ScrollReveal>

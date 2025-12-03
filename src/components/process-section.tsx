@@ -35,7 +35,7 @@ export function ProcessSection() {
     <section id="process" className="py-16 sm:py-24 bg-background">
       <div className="container mx-auto px-4">
         <ScrollReveal className="text-center mb-12">
-          <h2 className="font-headline text-4xl md:text-5xl font-bold text-foreground">{t('processTitle')}</h2>
+          <h2 className={`text-4xl md:text-5xl font-bold text-foreground ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>{t('processTitle')}</h2>
           <p className={`mt-4 max-w-2xl mx-auto text-lg text-muted-foreground ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
             {t('processSubtitle')}
           </p>
@@ -62,7 +62,7 @@ export function ProcessSection() {
                   <div className="process-icon-wrapper">
                     <step.icon className="process-icon" />
                   </div>
-                  <h3 className="process-title">{step.title}</h3>
+                  <h3 className={`process-title ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>{step.title}</h3>
                   <p className={`process-description ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>{step.description}</p>
                 </div>
               </div>

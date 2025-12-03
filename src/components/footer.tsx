@@ -13,7 +13,7 @@ export function Footer() {
           <div className="flex items-center gap-3">
             <Logo />
             <div>
-              <p className="font-headline text-2xl font-bold">Ima HomeBake</p>
+              <p className={`text-2xl font-bold ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>Ima HomeBake</p>
               <p className={`text-sm text-muted-foreground ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>{t('footerSlogan')}</p>
             </div>
           </div>
@@ -30,7 +30,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-6 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} {t('footerRights')}</p>
+          <p className={language === 'fa' ? 'font-vazir' : 'font-body'}>&copy; {new Date().getFullYear()} {t('footerRights')}</p>
         </div>
       </div>
     </footer>

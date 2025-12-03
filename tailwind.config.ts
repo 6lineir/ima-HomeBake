@@ -20,6 +20,7 @@ export default {
         body: ['Alegreya', 'serif'],
         headline: ['Belleza', 'sans-serif'],
         vazir: ['Vazirmatn', 'sans-serif'],
+        lalezar: ['Lalezar', 'cursive'],
         code: ['monospace'],
       },
       colors: {

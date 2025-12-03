@@ -52,7 +52,7 @@ export function Header() {
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
         <Link href="/" className="flex items-center gap-3" onClick={closeMenu}>
           <Logo />
-          <span className={cn('font-headline text-2xl font-bold', scrolled ? 'text-foreground' : 'text-white')}>
+          <span className={cn('text-2xl font-bold', scrolled ? 'text-foreground' : 'text-white', language === 'fa' ? 'font-lalezar' : 'font-headline')}>
             Ima HomeBake
           </span>
         </Link>
@@ -112,7 +112,7 @@ export function Header() {
               <div className="flex flex-col gap-6 p-6">
                 <Link href="/" className="flex items-center gap-2 mb-4" onClick={closeMenu}>
                   <Logo />
-                  <span className="font-headline text-xl font-bold">Ima HomeBake</span>
+                  <span className={`text-xl font-bold ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>Ima HomeBake</span>
                 </Link>
                 {navLinks.map((link) => (
                   <Link
