@@ -33,6 +33,12 @@ const nextConfig: NextConfig = {
         hostname: 'scontent-fra5-1.cdninstagram.com',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'plus.unsplash.com',
+        port: '',
+        pathname: '/**',
       }
     ],
   },
