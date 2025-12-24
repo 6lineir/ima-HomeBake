@@ -17,6 +17,15 @@ import {
 export function Header() {
   const { t, language, setLanguage } = useLanguage();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 10);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   const closeMenu = () => setIsMobileMenuOpen(false);
 
@@ -34,7 +43,8 @@ export function Header() {
   return (
     <header
       className={cn(
-        'fixed top-0 z-40 w-full transition-all duration-300 glass'
+        'fixed top-0 z-40 w-full transition-all duration-300',
+        isScrolled ? 'glass' : 'bg-transparent'
       )}
     >
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
