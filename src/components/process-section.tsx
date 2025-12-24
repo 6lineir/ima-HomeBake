@@ -45,7 +45,7 @@ export function ProcessSection() {
           {processSteps.map((step, index) => {
             const image = PlaceHolderImages.find((img) => img.id === step.imageId);
             return (
-              <div key={index} className="process-step">
+              <div key={index} className="process-step jelly-hover">
                 <div className="process-image-wrapper">
                   {image && (
                     <Image
