@@ -8,7 +8,7 @@ import { Footer } from '@/components/footer';
 import { InstagramPost } from '@/components/instagram-post';
 import ScrollReveal from '@/components/scroll-reveal';
 import { PlaceHolderImages, type ImagePlaceholder } from '@/lib/placeholder-images';
-import { Instagram, Phone, Mail, ArrowRight, Star } from 'lucide-react';
+import { Instagram, Phone, Mail, ArrowRight } from 'lucide-react';
 import { ProcessSection } from '@/components/process-section';
 import { useLanguage } from '@/context/language-context';
 import {
@@ -30,11 +30,11 @@ type InstagramPostType = ImagePlaceholder & {
 export default function Home() {
   const { t, language } = useLanguage();
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-image');
+  const certificateImage = PlaceHolderImages.find((img) => img.id === 'certificate-image');
   const heroImages = PlaceHolderImages.filter(img => ['hero-cake', 'cake-1', 'cake-2', 'cake-3'].includes(img.id));
   const [instagramPosts, setInstagramPosts] = useState<InstagramPostType[]>([]);
 
   useEffect(() => {
-    // Generate posts on the client-side to avoid hydration mismatch
     const generatedPosts = PlaceHolderImages.filter(
       (img) => img.id.startsWith('cake-')
     ).slice(0, 6).map((img, index) => ({
@@ -42,7 +42,7 @@ export default function Home() {
       caption: `Another beautiful creation! #${img.imageHint.replace(' ', '')} #ImaHomeBake`,
       likes: Math.floor(Math.random() * 200) + 50,
       comments: Math.floor(Math.random() * 30) + 5,
-      isReel: index % 3 === 0, // Mark every 3rd post as a reel for variety
+      isReel: index % 3 === 0,
     }));
     setInstagramPosts(generatedPosts);
   }, []);
@@ -151,30 +151,48 @@ export default function Home() {
         {/* About Section */}
         <section id="about" className="py-16 sm:py-24 bg-background">
           <div className="container mx-auto px-4">
-            <div className="grid md:grid-cols-2 gap-12 items-center">
-              <ScrollReveal>
+            <div className="grid md:grid-cols-5 gap-12 items-center">
+              <ScrollReveal className="md:col-span-2">
                 {aboutImage && (
                   <Image
                     src={aboutImage.imageUrl}
                     alt="Ima, the baker"
                     width={800}
-                    height={600}
-                    className="rounded-lg shadow-xl object-cover w-full aspect-[4/3] jelly-hover"
+                    height={1000}
+                    className="rounded-lg shadow-xl object-cover w-full h-full aspect-[4/5] jelly-hover"
                     data-ai-hint={aboutImage.imageHint}
                   />
                 )}
               </ScrollReveal>
-              <ScrollReveal delay={200} className="space-y-6">
-                <h2 className={`text-4xl md:text-5xl font-bold text-foreground ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>
-                  {t('aboutTitle')}
-                </h2>
-                <p className={`text-lg text-muted-foreground leading-relaxed ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
-                  {t('aboutParagraph1')}
-                </p>
-                <p className={`text-lg text-muted-foreground leading-relaxed ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
-                  {t('aboutParagraph2')}
-                </p>
-              </ScrollReveal>
+              <div className="md:col-span-3 space-y-6">
+                <ScrollReveal delay={200}>
+                  <h2 className={`text-4xl md:text-5xl font-bold text-foreground ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>
+                    {t('aboutTitle')}
+                  </h2>
+                  <p className={`mt-4 text-lg text-muted-foreground leading-relaxed ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
+                    {t('aboutParagraph1')}
+                  </p>
+                  <p className={`text-lg text-muted-foreground leading-relaxed mt-4 ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
+                    {t('aboutParagraph2')}
+                  </p>
+                </ScrollReveal>
+                <ScrollReveal delay={400}>
+                    {certificateImage && (
+                        <div className="mt-8">
+                            <a href={certificateImage.postUrl} target="_blank" rel="noopener noreferrer" className="jelly-hover block">
+                                <Image
+                                    src={certificateImage.imageUrl}
+                                    alt={certificateImage.description}
+                                    width={400}
+                                    height={300}
+                                    className="rounded-lg shadow-xl object-contain w-full h-auto max-w-md mx-auto"
+                                    data-ai-hint={certificateImage.imageHint}
+                                />
+                            </a>
+                        </div>
+                    )}
+                </ScrollReveal>
+              </div>
             </div>
           </div>
         </section>
@@ -189,19 +207,25 @@ export default function Home() {
               </p>
             </ScrollReveal>
             <ScrollReveal delay={200}>
-              <div className="mt-10 flex flex-wrap justify-center gap-8 md:gap-12">
-                <a href="https://www.instagram.com/ima.homebake" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 group jelly-hover">
-                  <Instagram className="h-8 w-8 text-primary" />
-                  <span className={`text-lg font-medium group-hover:underline ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>@ima.homebake</span>
-                </a>
-                <a href="mailto:hello@imahomebake.com" className="flex items-center gap-3 group jelly-hover">
-                  <Mail className="h-8 w-8 text-primary" />
-                  <span className={`text-lg font-medium group-hover:underline ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>hello@imahomebake.com</span>
-                </a>
-                <a href="tel:+1-234-567-890" className="flex items-center gap-3 group jelly-hover">
-                  <Phone className="h-8 w-8 text-primary" />
-                  <span className={`text-lg font-medium group-hover:underline ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>+1 (234) 567-890</span>
-                </a>
+              <div className="mt-10 flex flex-wrap justify-center gap-4 sm:gap-8 md:gap-12">
+                <Button asChild variant="ghost" className="jelly-hover text-lg">
+                  <a href="https://www.instagram.com/ima.homebake" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 group">
+                    <Instagram className="h-7 w-7 text-primary" />
+                    <span className={`group-hover:underline ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>@ima.homebake</span>
+                  </a>
+                </Button>
+                <Button asChild variant="ghost" className="jelly-hover text-lg">
+                  <a href="mailto:hello@imahomebake.com" className="flex items-center gap-3 group">
+                    <Mail className="h-7 w-7 text-primary" />
+                    <span className={`group-hover:underline ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>hello@imahomebake.com</span>
+                  </a>
+                </Button>
+                <Button asChild variant="ghost" className="jelly-hover text-lg">
+                  <a href="tel:+1-234-567-890" className="flex items-center gap-3 group">
+                    <Phone className="h-7 w-7 text-primary" />
+                    <span className={`group-hover:underline ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>+1 (234) 567-890</span>
+                  </a>
+                </Button>
               </div>
             </ScrollReveal>
           </div>
@@ -212,3 +236,5 @@ export default function Home() {
     </div>
   );
 }
+
+    

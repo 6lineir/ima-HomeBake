@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Logo } from '@/components/logo';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetTrigger, SheetHeader } from '@/components/ui/sheet';
 import { Menu, Globe } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useLanguage } from '@/context/language-context';
@@ -86,41 +86,45 @@ export function Header() {
 
         {/* Mobile Nav */}
         <div className="md:hidden flex items-center gap-2">
-           <DropdownMenu>
-            <DropdownMenuTrigger asChild>
-              <Button variant="ghost" size="icon" className='text-foreground hover:bg-white/20'>
-                <Globe className="h-6 w-6" />
-                <span className="sr-only">Change language</span>
-              </Button>
-            </DropdownMenuTrigger>
-            <DropdownMenuContent align="end" className="glass">
-              <DropdownMenuItem onClick={() => handleLanguageChange('en')}>English</DropdownMenuItem>
-              <DropdownMenuItem onClick={() => handleLanguageChange('fa')}>فارسی</DropdownMenuItem>
-            </DropdownMenuContent>
-          </DropdownMenu>
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon" className='text-foreground hover:bg-white/20'>
+              <Button variant="ghost" size="icon" className='text-foreground/80 hover:bg-white/20 hover:text-foreground'>
                 <Menu className="h-6 w-6" />
                 <span className="sr-only">Open menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="glass">
-              <div className="flex flex-col gap-6 p-6">
-                <Link href="/" className="flex items-center gap-2 mb-4" onClick={closeMenu}>
+            <SheetContent side="right" className="glass w-[80vw] sm:w-[320px]">
+              <SheetHeader className="mb-8">
+                 <Link href="/" className="flex items-center gap-3" onClick={closeMenu}>
                   <Logo />
-                  <span className={`text-xl font-bold ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>Ima HomeBake</span>
+                  <span className={`text-2xl font-bold ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>Ima HomeBake</span>
                 </Link>
+              </SheetHeader>
+              <div className="flex flex-col gap-6">
                 {navLinks.map((link) => (
                   <Link
                     key={link.href}
                     href={link.href}
-                    className={`text-xl ${language === 'fa' ? 'font-vazir' : 'font-medium'}`}
+                    className={`text-2xl ${language === 'fa' ? 'font-vazir' : 'font-medium'}`}
                     onClick={closeMenu}
                   >
                     {link.label}
                   </Link>
                 ))}
+              </div>
+               <div className="absolute bottom-8 left-0 right-0 p-6 flex justify-center">
+                  <DropdownMenu>
+                    <DropdownMenuTrigger asChild>
+                      <Button variant="outline" className='glass'>
+                        <Globe className="mr-2 h-5 w-5" />
+                        <span>{language === 'en' ? 'Language' : 'زبان'}</span>
+                      </Button>
+                    </DropdownMenuTrigger>
+                    <DropdownMenuContent align="center" className="glass w-[180px]">
+                      <DropdownMenuItem onClick={() => handleLanguageChange('en')}>English</DropdownMenuItem>
+                      <DropdownMenuItem onClick={() => handleLanguageChange('fa')}>فارسی</DropdownMenuItem>
+                    </DropdownMenuContent>
+                  </DropdownMenu>
               </div>
             </SheetContent>
           </Sheet>
@@ -129,3 +133,5 @@ export function Header() {
     </header>
   );
 }
+
+    
