@@ -7,7 +7,7 @@ import { useLanguage } from '@/context/language-context';
 export function Footer() {
   const { t, language } = useLanguage();
   return (
-    <footer className="bg-secondary/50">
+    <footer className="glass">
       <div className="container mx-auto px-4 py-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-center gap-3">
@@ -18,18 +18,18 @@ export function Footer() {
             </div>
           </div>
           <div className="flex gap-6">
-            <a href="https://www.instagram.com/ima.homebake" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-muted-foreground transition-colors hover:text-primary">
+            <a href="https://www.instagram.com/ima.homebake" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-muted-foreground transition-colors hover:text-primary jelly-hover">
               <Instagram className="h-7 w-7" />
             </a>
-            <a href="tel:+1234567890" aria-label="Phone" className="text-muted-foreground transition-colors hover:text-primary">
+            <a href="tel:+1234567890" aria-label="Phone" className="text-muted-foreground transition-colors hover:text-primary jelly-hover">
               <Phone className="h-7 w-7" />
             </a>
-            <a href="mailto:hello@imahomebake.com" aria-label="Email" className="text-muted-foreground transition-colors hover:text-primary">
+            <a href="mailto:hello@imahomebake.com" aria-label="Email" className="text-muted-foreground transition-colors hover:text-primary jelly-hover">
               <Mail className="h-7 w-7" />
             </a>
           </div>
         </div>
-        <div className="mt-8 border-t border-border pt-6 text-center text-sm text-muted-foreground">
+        <div className="mt-8 border-t border-primary/20 pt-6 text-center text-sm text-muted-foreground">
           <p className={language === 'fa' ? 'font-vazir' : 'font-body'}>&copy; {new Date().getFullYear()} {t('footerRights')}</p>
         </div>
       </div>

@@ -20,14 +20,14 @@ export function InstagramPost({ post }: InstagramPostProps) {
       href={post.postUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="group block relative overflow-hidden rounded-lg shadow-lg"
+      className="group block relative overflow-hidden rounded-2xl shadow-lg glass"
     >
       <Image
         src={post.imageUrl}
         alt={post.caption}
         width={400}
         height={400}
-        className="aspect-square object-cover w-full transition-transform duration-300 group-hover:scale-105"
+        className="aspect-square object-cover w-full transition-transform duration-500 group-hover:scale-110"
         data-ai-hint={post.imageHint}
       />
       {post.isReel && (

@@ -16,17 +16,7 @@ import {
 
 export function Header() {
   const { t, language, setLanguage } = useLanguage();
-  const [scrolled, setScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 10);
-    };
-    window.addEventListener('scroll', handleScroll);
-    handleScroll(); // Set initial state
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
 
   const closeMenu = () => setIsMobileMenuOpen(false);
 
@@ -44,41 +34,40 @@ export function Header() {
   return (
     <header
       className={cn(
-        'fixed top-0 z-40 w-full transition-all duration-300',
-        scrolled ? 'bg-background/80 backdrop-blur-lg shadow-md' : 'bg-transparent backdrop-blur-sm'
+        'fixed top-0 z-40 w-full transition-all duration-300 glass'
       )}
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
-        <Link href="/" className="flex items-center gap-3" onClick={closeMenu}>
+        <Link href="/" className="flex items-center gap-3 jelly-hover" onClick={closeMenu}>
           <Logo />
-          <span className={cn('text-2xl font-bold text-white', language === 'fa' ? 'font-lalezar' : 'font-headline')}>
+          <span className={cn('text-2xl font-bold text-foreground', language === 'fa' ? 'font-lalezar' : 'font-headline')}>
             Ima HomeBake
           </span>
         </Link>
         
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav className="hidden md:flex items-center gap-2">
           {navLinks.map((link) => (
-            <Link 
-              key={link.href} 
-              href={link.href} 
-              className={cn(
-                'text-lg text-white/90 transition-colors hover:text-white', 
-                language === 'fa' ? 'font-vazir' : 'font-medium' 
-              )}
-              style={{ textShadow: '0 1px 3px rgba(0,0,0,0.4)' }}
-            >
-              {link.label}
-            </Link>
+            <Button variant="ghost" asChild key={link.href}>
+              <Link 
+                href={link.href} 
+                className={cn(
+                  'text-lg text-foreground/80 hover:text-foreground', 
+                  language === 'fa' ? 'font-vazir' : 'font-medium' 
+                )}
+              >
+                {link.label}
+              </Link>
+            </Button>
           ))}
            <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <Button variant="ghost" size="icon" className='text-white/90 hover:bg-white/10 hover:text-white'>
+              <Button variant="ghost" size="icon" className='text-foreground/80 hover:bg-white/20 hover:text-foreground'>
                 <Globe className="h-6 w-6" />
                 <span className="sr-only">Change language</span>
               </Button>
             </DropdownMenuTrigger>
-            <DropdownMenuContent align="end">
+            <DropdownMenuContent align="end" className="glass">
               <DropdownMenuItem onClick={() => handleLanguageChange('en')}>English</DropdownMenuItem>
               <DropdownMenuItem onClick={() => handleLanguageChange('fa')}>فارسی</DropdownMenuItem>
             </DropdownMenuContent>
@@ -89,24 +78,24 @@ export function Header() {
         <div className="md:hidden flex items-center gap-2">
            <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <Button variant="ghost" size="icon" className='text-white hover:bg-white/10'>
+              <Button variant="ghost" size="icon" className='text-foreground hover:bg-white/20'>
                 <Globe className="h-6 w-6" />
                 <span className="sr-only">Change language</span>
               </Button>
             </DropdownMenuTrigger>
-            <DropdownMenuContent align="end">
+            <DropdownMenuContent align="end" className="glass">
               <DropdownMenuItem onClick={() => handleLanguageChange('en')}>English</DropdownMenuItem>
               <DropdownMenuItem onClick={() => handleLanguageChange('fa')}>فارسی</DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>
           <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon" className='text-white hover:bg-white/10'>
+              <Button variant="ghost" size="icon" className='text-foreground hover:bg-white/20'>
                 <Menu className="h-6 w-6" />
                 <span className="sr-only">Open menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right">
+            <SheetContent side="right" className="glass">
               <div className="flex flex-col gap-6 p-6">
                 <Link href="/" className="flex items-center gap-2 mb-4" onClick={closeMenu}>
                   <Logo />
