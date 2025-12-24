@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Logo } from '@/components/logo';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger, SheetHeader } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetTrigger, SheetHeader, SheetTitle } from '@/components/ui/sheet';
 import { Menu, Globe } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useLanguage } from '@/context/language-context';
@@ -99,6 +99,7 @@ export function Header() {
                   <Logo />
                   <span className={`text-2xl font-bold ${language === 'fa' ? 'font-lalezar' : 'font-headline'}`}>Ima HomeBake</span>
                 </Link>
+                <SheetTitle className="sr-only">Menu</SheetTitle>
               </SheetHeader>
               <div className="flex flex-col gap-6">
                 {navLinks.map((link) => (
@@ -133,5 +134,3 @@ export function Header() {
     </header>
   );
 }
-
-    
