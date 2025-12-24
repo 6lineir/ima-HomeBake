@@ -4,7 +4,7 @@ import Image from 'next/image';
 export function Logo() {
   return (
     <Image
-      src="/logo.png"
+      src="/logo.jpg"
       alt="Ima HomeBake Logo"
       width={50}
       height={50}
