@@ -37,7 +37,7 @@ export function Header() {
         'fixed top-0 z-40 w-full transition-all duration-300 glass'
       )}
     >
-      <div className="container mx-auto flex h-20 items-center justify-between px-4">
+      <div className="container mx-auto flex h-16 items-center justify-between px-4">
         <Link href="/" className="flex items-center gap-3 jelly-hover" onClick={closeMenu}>
           <Logo />
           <span className={cn('text-2xl font-bold text-foreground', language === 'fa' ? 'font-lalezar' : 'font-headline')}>
