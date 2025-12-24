@@ -1,3 +1,4 @@
+
 'use client';
 import { useState, useEffect, useRef } from 'react';
 import Image from 'next/image';
@@ -37,12 +38,12 @@ export default function Home() {
   useEffect(() => {
     const generatedPosts = PlaceHolderImages.filter(
       (img) => img.id.startsWith('cake-')
-    ).slice(0, 6).map((img, index) => ({
+    ).slice(0, 9).map((img, index) => ({
       ...img,
       caption: `Another beautiful creation! #${img.imageHint.replace(' ', '')} #ImaHomeBake`,
       likes: Math.floor(Math.random() * 200) + 50,
       comments: Math.floor(Math.random() * 30) + 5,
-      isReel: index % 3 === 0,
+      isReel: index % 4 === 0,
     }));
     setInstagramPosts(generatedPosts);
   }, []);
