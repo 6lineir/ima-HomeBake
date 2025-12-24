@@ -1,3 +1,4 @@
+'use client';
 import Image from 'next/image';
 
 export function Logo() {
@@ -9,6 +10,7 @@ export function Logo() {
       height={50}
       className="rounded-full border-2 border-white shadow-sm"
       data-ai-hint="baker logo"
+      priority
     />
   );
 }
