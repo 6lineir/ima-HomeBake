@@ -3,112 +3,112 @@
     {
       "id": "logo",
       "description": "Ima HomeBake Logo",
-      "imageUrl": "https://images.unsplash.com/photo-1563180269-14f16b230482?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiYWtlciUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDc2NDg2N3ww&ixlib=rb-4.1.0&q=80&w=150",
+      "imageUrl": "/logo.jpg",
       "imageHint": "baker logo",
       "postUrl": "https://www.instagram.com/ima.homebake"
     },
     {
       "id": "hero-cake",
       "description": "A stunning and elegant cake as the hero image",
-      "imageUrl": "https://images.unsplash.com/photo-1579306240219-a84f997c6776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYWtlciUyMGZyb3N0aW5nJTIwY2FrZXxlbnwwfHx8fDE3NjQ4NzEwNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1579306240219-a84f997c6776?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "elegant cake",
       "postUrl": "https://www.instagram.com/p/C_123456789/"
     },
     {
       "id": "cake-1",
       "description": "A beautiful pink cake decorated with macarons.",
-      "imageUrl": "https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=1050&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "pink cake",
       "postUrl": "https://www.instagram.com/p/C-J3l-yP-sA/"
     },
     {
       "id": "cake-2",
       "description": "A classic white cake adorned with fresh flowers.",
-      "imageUrl": "https://images.unsplash.com/photo-1616690710400-a15d716d5a63?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=1050&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1616690710400-a15d716d5a63?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "floral cake",
       "postUrl": "https://www.instagram.com/p/C-A4n-iS-jG/"
     },
     {
       "id": "cake-3",
       "description": "A rich chocolate cake with a glossy drip effect.",
-      "imageUrl": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=1080&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "chocolate cake",
       "postUrl": "https://www.instagram.com/p/C9_p-q4y-Z0/"
     },
     {
       "id": "cake-4",
       "description": "A delicious looking cookie.",
-      "imageUrl": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=764&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "delicious cookie",
       "postUrl": "https://www.instagram.com/p/C99Q-x_y-b8/"
     },
     {
       "id": "cake-5",
       "description": "A stack of chocolate chip cookies.",
-      "imageUrl": "https://plus.unsplash.com/premium_photo-1669939522067-15a4521843b0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=687&q=80",
+      "imageUrl": "https://plus.unsplash.com/premium_photo-1669939522067-15a4521843b0?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "chocolate cookie",
       "postUrl": "https://www.instagram.com/p/C96s-Tky-eH/"
     },
     {
       "id": "cake-6",
       "description": "A cake with a simple and minimalist design.",
-      "imageUrl": "https://images.unsplash.com/photo-1627834377411-8da5f4f8993a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=687&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1627834377411-8da5f4f8993a?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "minimalist cake",
       "postUrl": "https://www.instagram.com/p/C94C-vFy-dF/"
     },
     {
       "id": "cake-7",
       "description": "A vibrant rainbow-layered cake.",
-      "imageUrl": "https://images.unsplash.com/photo-1614707267537-b85aaf00c8b7?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=687&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1614707267537-b85aaf00c8b7?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "rainbow cake",
       "postUrl": "https://www.instagram.com/p/C91g-fWy-P_/"
     },
     {
       "id": "cake-8",
       "description": "A rustic-style naked cake with berries.",
-      "imageUrl": "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b1P?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=687&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b1P?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "rustic cake",
       "postUrl": "https://www.instagram.com/p/C9y3-gRy-Zq/"
     },
     {
       "id": "cake-9",
       "description": "A luxurious red velvet cake slice.",
-      "imageUrl": "https://images.unsplash.com/photo-1604413191066-4dd207f36ab2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=687&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1604413191066-4dd207f36ab2?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "red velvet",
       "postUrl": "https://www.instagram.com/p/C9wK-tIy-Xc/"
     },
     {
       "id": "about-image",
       "description": "A portrait of the baker, Ima.",
-      "imageUrl": "https://images.unsplash.com/photo-1563180269-14f16b230482?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiYWtlciUyMHBvcnRyYWl0fGVufDB8fHx8MTc2NDc2NDg2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1563180269-14f16b230482?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "baker portrait",
       "postUrl": "https://www.instagram.com/ima.homebake"
     },
     {
       "id": "process-1",
       "description": "High-quality baking ingredients like flour, eggs, and sugar.",
-      "imageUrl": "https://images.unsplash.com/photo-1725524090474-16bb5f5ea238?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FrZSUyMGRlY29yYXRpbmd8ZW58MHx8fHwxNzY0NjU1OTYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "baking ingredients",
       "postUrl": "https://www.instagram.com/ima.homebake"
     },
     {
       "id": "process-2",
       "description": "A baker's hands skillfully kneading dough on a floured surface.",
-      "imageUrl": "https://images.unsplash.com/photo-1716237388463-14fdbfc0ca5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYWtlciUyMGtuZWFkaW5nfGVufDB8fHx8MTc2NDczMjcxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1581952044555-5cfa182f55a3?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "baker kneading",
       "postUrl": "https://www.instagram.com/ima.homebake"
     },
     {
       "id": "process-3",
       "description": "A beautifully decorated cake being finalized with intricate details.",
-      "imageUrl": "https://images.unsplash.com/photo-1646405530904-a48b466d8340?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFraW5nJTIwaW5ncmVkaWVudHN8ZW58MHx8fHwxNzY0NzMyNzE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1559620192-032c5370605f?ixlib=rb-4.0.3&q=80&fm=jpg&crop=entropy&cs=tinysrgb&w=1080",
       "imageHint": "cake decorating",
       "postUrl": "https://www.instagram.com/ima.homebake"
     },
     {
       "id": "certificate-image",
       "description": "Food Handler Certification for Ima DolatabadiFarahani.",
-      "imageUrl": "https://storage.googleapis.com/stabl-agent-assests/173367/PROBE_IT_FOD_SAFETY_TRAINING_AND_CERTIFICATION__Probe_It_Food_Safety_is_proud_to_award_the_title_of_Certified_Food_Handler_to_Ima_DolatabadiFarahani_On_recognition_of_successful_completion_of_the_Food_Handler_Certification_Program_that_meets_the_requirements_of_all_provincial_governments_in_Canada._Certificate_Date_September_14_2025_Expiry_Date_September_13_2030_Certificate_Number_6SPqXACOJF_VERIFY_THIS_CERTIFICATE_www.probeit.ca_verify-certificate_Stika_Chief_Executive_Officer.png",
+      "imageUrl": "/Certificate.png",
       "imageHint": "food safety certificate",
       "postUrl": "https://www.probeit.ca/verify-certificate"
     }
