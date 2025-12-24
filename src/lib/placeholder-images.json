@@ -1,13 +1,6 @@
 {
   "placeholderImages": [
     {
-      "id": "logo",
-      "description": "Ima HomeBake Logo",
-      "imageUrl": "/logo.jpg",
-      "imageHint": "baker logo",
-      "postUrl": "https://www.instagram.com/ima.homebake"
-    },
-    {
       "id": "hero-cake",
       "description": "A stunning and elegant cake as the hero image",
       "imageUrl": "https://images.unsplash.com/photo-1760401697752-ab723885ff27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlbGVnYW50JTIwY2FrZXxlbnwwfHx8fDE3NjY1ODQxNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -59,7 +52,7 @@
     {
       "id": "cake-7",
       "description": "A vibrant rainbow-layered cake.",
-      "imageUrl": "https://images.unsplash.com/photo-1684244090854-9bc9227a6faf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyYWluYm93JTIwY2FrZXxlbnwwfHx8fDE3NjY1OTgwNjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1684244090854-9bc9227a6faf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyYWluYm93JTIwY2FrZXxlbnwwfHx8fDE3NjY1OTgwNjZ8MA&ixlib M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyYWluYm93JTIwY2FrZXxlbnwwfHx8fDE3NjY1OTgwNjZ8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "rainbow cake",
       "postUrl": "https://www.instagram.com/p/C91g-fWy-P_/"
     },
@@ -101,7 +94,7 @@
     {
       "id": "process-3",
       "description": "A beautifully decorated cake being finalized with intricate details.",
-      "imageUrl": "https://images.unsplash.com/photo-1714386351168-2567bc57efad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FrZSUyMGRlY29yYXRpbmd8ZW58MHx8fHwxNzY2NTk4MDY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1714386351168-2567bc57efad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FrZSUyMGRlY29yYXRpbmd8ZW58MHx8fHwxNzY2NTk4MDY2fDA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "cake decorating",
       "postUrl": "https://www.instagram.com/ima.homebake"
     },
