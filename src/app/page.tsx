@@ -30,7 +30,6 @@ type InstagramPostType = ImagePlaceholder & {
 export default function Home() {
   const { t, language } = useLanguage();
   const aboutImage = PlaceHolderImages.find((img) => img.id === 'about-image');
-  const certificateImage = PlaceHolderImages.find((img) => img.id === 'certificate-image');
   const heroImages = PlaceHolderImages.filter(img => ['hero-cake', 'cake-1', 'cake-2', 'cake-3'].includes(img.id));
   const [instagramPosts, setInstagramPosts] = useState<InstagramPostType[]>([]);
 
@@ -137,7 +136,7 @@ export default function Home() {
               <CarouselContent className="-ml-4">
                 {instagramPosts.map((post) => (
                   <CarouselItem key={post.id} className="md:basis-1/2 lg:basis-1/3 pl-4">
-                     <div className="float" style={{animationDelay: `${Math.random() * 2}s`}}>
+                     <div className="float jelly-hover" style={{animationDelay: `${Math.random() * 2}s`}}>
                        <InstagramPost post={post} />
                      </div>
                   </CarouselItem>
@@ -175,18 +174,6 @@ export default function Home() {
                 <p className={`text-lg text-muted-foreground leading-relaxed ${language === 'fa' ? 'font-vazir' : 'font-body'}`}>
                   {t('aboutParagraph2')}
                 </p>
-                 {certificateImage && (
-                   <div className="glass p-4 rounded-lg flex items-center gap-4">
-                      <Star className="h-10 w-10 text-yellow-500" />
-                      <div>
-                        <h3 className="font-bold text-lg text-foreground">Certified Food Handler</h3>
-                        <p className="text-muted-foreground">Committed to the highest standards of safety and quality.</p>
-                         <a href={certificateImage.postUrl} target="_blank" rel="noopener noreferrer" className="text-sm text-primary hover:underline mt-1 block">
-                          View Certificate
-                        </a>
-                      </div>
-                   </div>
-                  )}
               </ScrollReveal>
             </div>
           </div>
