@@ -102,9 +102,9 @@
   }
 
   .glass {
-    background: rgba(255, 255, 255, 0.3);
-    backdrop-filter: blur(32px);
-    -webkit-backdrop-filter: blur(32px);
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(48px);
+    -webkit-backdrop-filter: blur(48px);
     border: 1px solid rgba(255, 255, 255, 0.4);
     box-shadow: 0 8px 32px 0 rgba(255, 143, 171, 0.15);
     will-change: transform;
