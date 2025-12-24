@@ -8,9 +8,10 @@ export function Logo() {
       alt="Ima HomeBake Logo"
       width={50}
       height={50}
-      className="rounded-full border-2 border-white shadow-sm"
+      className="rounded-full border-2 border-primary shadow-lg"
       data-ai-hint="baker logo"
       priority
+      quality={100}
     />
   );
 }
